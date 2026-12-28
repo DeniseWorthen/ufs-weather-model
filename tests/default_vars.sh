@@ -782,6 +782,7 @@ export_gfs_physics() {
   EFFR_IN=.false.
   # Thompson MP
   LRADAR=.false.
+  NSFULLRADAR_DIAG=3600
   LTAEROSOL=.false.
   EXT_DIAG_THOMPSON=.false.
   SEDI_SEMI=.true.
