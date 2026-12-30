@@ -1082,6 +1082,7 @@ export LGFDLMPRAD=.false.
 export EFFR_IN=.false.
 # Thompson MP
 export LRADAR=.false.
+export NSFULLRADAR_DIAG=3600
 export LTAEROSOL=.false.
 export MRAEROSOL=.false.
 export LTHAILAWARE=.false.

@@ -121,6 +121,7 @@
   mraerosol    = @[MRAEROSOL]
   lthailaware  = @[LTHAILAWARE]
   lradar       = @[LRADAR]
+  nsfullradar_diag = @[NSFULLRADAR_DIAG]
   ttendlim     = @[TTENDLIM]
   dt_inner     = @[DT_INNER]
   sedi_semi    = @[SEDI_SEMI]
